@@ -1,4 +1,4 @@
-import { Home, Users, CreditCard, Settings, Moon, LogOut, Menu } from 'lucide-react'
+import { Home, Users,  Settings, Moon, LogOut, } from 'lucide-react'
 import { useAppStore } from '../store/useAppStore'
 
 const NAV_ITEMS = [
@@ -9,7 +9,7 @@ const NAV_ITEMS = [
 ]
 
 export default function Sidebar() {
-  const { sidebarOpen, setSidebarOpen, activePage, setActivePage, toggleDarkMode, darkMode } = useAppStore()
+  const { sidebarOpen, setSidebarOpen, activePage, setActivePage, toggleDarkMode,  } = useAppStore()
 
   return (
     <>
@@ -30,8 +30,8 @@ export default function Sidebar() {
         `}
       >
         {/* Logo */}
-        <div className="flex items-center gap-3 px-4 py-5 border-b border-gray-100 dark:border-gray-800 min-h-[72px]">
-          <div className="w-10 h-10 bg-gray-900 dark:bg-white rounded-lg flex items-center justify-center flex-shrink-0">
+        <div className="flex items-center gap-3 px-4 py-5 border-b border-gray-100 dark:border-gray-800   ">
+          <div className="w-10 h-10 bg-gray-900 dark:bg-white rounded-lg flex items-center justify-center ">
             <span className="text-white dark:text-gray-900 font-bold text-xs leading-none text-center">
               EDU<br />NEX
             </span>
@@ -58,7 +58,7 @@ export default function Sidebar() {
                 }
               `}
             >
-              <Icon size={20} className="flex-shrink-0" />
+              <Icon size={20} className="" />
               {sidebarOpen && <span>{label}</span>}
             </button>
           ))}
@@ -70,11 +70,11 @@ export default function Sidebar() {
             onClick={toggleDarkMode}
             className="w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium text-gray-600 dark:text-gray-400 hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors"
           >
-            <Moon size={20} className="flex-shrink-0" />
+            <Moon size={20} className="" />
             {sidebarOpen && <span>Tun rejimi</span>}
           </button>
           <button className="w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium text-gray-600 dark:text-gray-400 hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors">
-            <LogOut size={20} className="flex-shrink-0" />
+            <LogOut size={20} className="" />
             {sidebarOpen && <span>Chiqish</span>}
           </button>
         </div>

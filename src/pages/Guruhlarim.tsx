@@ -134,7 +134,7 @@ export default function UsersPage() {
                       </td>
                     </tr>
                   ) : (
-                    filteredUsers.map((user, idx) => (
+                    filteredUsers.map((user, ) => (
                       <tr
                         key={user.id}
                         className="hover:bg-gray-800/30 transition-colors"
